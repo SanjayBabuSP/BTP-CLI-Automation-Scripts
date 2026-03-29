@@ -2,12 +2,12 @@
 
 Automate your SAP BTP account provisioning with shell and Python scripts. This project provides idempotent infrastructure-as-code scripts for managing subaccounts, role collections, entitlements, and services on SAP Business Technology Platform (BTP).
 
-Why Python Scripts Instead of Terraform?
+### Why Python Scripts Instead of Terraform?
 
 While Terraform is a powerful infrastructure-as-code tool, this project uses Python-based shell automation for the following reasons:
 Terraform is better suited for large-scale, production-grade infrastructure management, whereas this project emphasizes scripting-based automation and learning.
 
-## 🎯 Features
+## Features
 
 - **Idempotent Setup Scripts** — Safe to re-run; scripts check if resources exist before creating
 - **Dry-Run Mode** — Preview all changes before executing with `--dry-run` flag
@@ -17,7 +17,7 @@ Terraform is better suited for large-scale, production-grade infrastructure mana
 - **Comprehensive Logging** — Color-coded output for easy troubleshooting
 - **Works with BTP Trial Accounts** — Free to use; fully compatible with trial environments
 
-## 📋 Prerequisites
+## Prerequisites
 
 - **SAP BTP Trial Account** — [Create one here](https://cockpit.btp.cloud.sap)
 - **BTP CLI** — Download from [SAP Development Tools](https://tools.hana.ondemand.com/#cloud-btpcli)
@@ -27,7 +27,7 @@ Terraform is better suited for large-scale, production-grade infrastructure mana
 - **Git**
 - **Bash/Zsh** (Linux, Mac, WSL on Windows)
 
-## 🚀 Quick Start
+## Quick Start
 
 ### 1. Install BTP CLI
 
@@ -77,32 +77,7 @@ make setup-all --dry-run
 make setup-all
 ```
 
-## 📁 Project Structure
-
-```
-btp-cli-automation/
-├── scripts/
-│   ├── main.py                 # Python orchestrator
-│   ├── subaccount/
-│   │   └── create-subaccount.sh
-│   ├── security/
-│   │   └── setup-roles.sh
-│   ├── services/              # Service management scripts
-│   └── utils/
-│       └── logger.sh           # Logging utilities
-├── configs/
-│   ├── dev-config.json         # Development configuration
-│   ├── qa-config.json          # QA configuration
-│   └── prod-config.json        # Production configuration
-├── tests/
-│   └── test_main.py            # Unit tests
-├── .env.example                # Environment template
-├── .gitignore                  # Git ignore rules
-├── Makefile                    # Build automation
-└── README.md                   # This file
-```
-
-## ⚙️ Configuration
+## Configuration
 
 ### Environment Variables (.env)
 
@@ -152,7 +127,7 @@ Each config file defines:
 }
 ```
 
-## 📦 Available Commands
+## Available Commands
 
 ### Using Make
 
@@ -223,7 +198,7 @@ All scripts use color-coded logging:
 - `[ERROR]` — Error occurred (red)
 - `[DRY-RUN]` — Would execute in dry-run mode (yellow)
 
-## ✅ Best Practices
+## Best Practices
 
 1. **Always Use Dry-Run First** — Preview changes before executing:
 
@@ -248,7 +223,7 @@ All scripts use color-coded logging:
 - **Entitlements** — Read-mode support; assignments depend on trial entitlements
 - **Account Expiry** — Trial accounts expire after 90 days
 
-## 🐛 Troubleshooting
+## Troubleshooting
 
 ### "Not logged in to BTP CLI"
 
@@ -290,26 +265,20 @@ export BTP_GLOBAL_ACCOUNT=your-global-account-subdomain
 # Or add to .env file
 ```
 
-## 📚 Learning Resources
+## Learning Resources
 
 - [SAP BTP CLI Documentation](https://help.sap.com/doc/fc1e6f4849b949269144b1b376e1e13a/Cloud/en-US/index.html)
 - [BTP Cockpit](https://cockpit.btp.cloud.sap)
 - [SAP BTP Free Tier](https://www.sap.com/products/btp/free-tier.html)
 - [Infrastructure as Code with BTP](https://blogs.sap.com)
 
-## 📄 License
+## License
 
 This project is open source and available under the MIT License.
 
-## 🤝 Contributing
+## Contributing
 
-Contributions are welcome! Please:
-
-1. Fork the repository
-2. Create a feature branch (`git checkout -b feature/amazing-feature`)
-3. Commit your changes (`git commit -m 'Add amazing feature'`)
-4. Push to the branch (`git push origin feature/amazing-feature`)
-5. Open a Pull Request
+Why are you contributing? This is just a simple project for my learning - to Showcase.
 
 ## 📞 Support
 
