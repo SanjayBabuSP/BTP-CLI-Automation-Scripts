@@ -1,0 +1,25 @@
+{
+  "globalAccount": "2d8a43d6trial-ga",
+  "region": "ap21",
+  "subaccounts": [
+    {
+      "name": "prod-subaccount",
+      "displayName": "Production",
+      "subdomain": "prod-sa-sanjay",
+      "region": "ap21",
+      "description": "Production subaccount for BTP apps",
+      "labels": { "environment": "prod", "team": "platform" }
+    }
+  ],
+  "roleCollections": [
+    {
+      "name": "ProdDeveloperRole",
+      "description": "Production role collection",
+      "roles": ["Subaccount Viewer", "Cloud Connector Administrator"]
+    }
+  ],
+  "entitlements": [
+    { "serviceName": "destination", "plan": "lite", "quota": 1 },
+    { "serviceName": "connectivity", "plan": "lite", "quota": 1 }
+  ]
+}

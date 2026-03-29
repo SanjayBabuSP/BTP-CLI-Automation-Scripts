@@ -1,0 +1,36 @@
+{
+  "globalAccount": "y2d8a43d6trial",
+  "region": "ap21",
+  "subaccounts": [
+    {
+      "name": "dev-subaccount",
+      "displayName": "Development",
+      "subdomain": "dev-sa-yourname",
+      "region": "ap21",
+      "description": "Development subaccount for BTP apps",
+      "labels": {
+        "environment": "dev",
+        "team": "platform"
+      }
+    }
+  ],
+  "roleCollections": [
+    {
+      "name": "CustomDeveloperRole",
+      "description": "Custom developer role collection",
+      "roles": ["Subaccount Viewer", "Cloud Connector Administrator"]
+    }
+  ],
+  "entitlements": [
+    {
+      "serviceName": "destination",
+      "plan": "lite",
+      "quota": 1
+    },
+    {
+      "serviceName": "connectivity",
+      "plan": "lite",
+      "quota": 1
+    }
+  ]
+}

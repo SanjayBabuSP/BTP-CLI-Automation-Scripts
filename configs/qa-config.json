@@ -1,0 +1,25 @@
+{
+  "globalAccount": "2d8a43d6trial-ga",
+  "region": "ap21",
+  "subaccounts": [
+    {
+      "name": "qa-subaccount",
+      "displayName": "QA",
+      "subdomain": "qa-sa-sanjay",
+      "region": "ap21",
+      "description": "QA subaccount for BTP apps",
+      "labels": { "environment": "qa", "team": "platform" }
+    }
+  ],
+  "roleCollections": [
+    {
+      "name": "QADeveloperRole",
+      "description": "QA role collection",
+      "roles": ["Subaccount Viewer", "Cloud Connector Administrator"]
+    }
+  ],
+  "entitlements": [
+    { "serviceName": "destination", "plan": "lite", "quota": 1 },
+    { "serviceName": "connectivity", "plan": "lite", "quota": 1 }
+  ]
+}
