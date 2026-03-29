@@ -2,6 +2,11 @@
 
 Automate your SAP BTP account provisioning with shell and Python scripts. This project provides idempotent infrastructure-as-code scripts for managing subaccounts, role collections, entitlements, and services on SAP Business Technology Platform (BTP).
 
+Why Python Scripts Instead of Terraform?
+
+While Terraform is a powerful infrastructure-as-code tool, this project uses Python-based shell automation for the following reasons:
+Terraform is better suited for large-scale, production-grade infrastructure management, whereas this project emphasizes scripting-based automation and learning.
+
 ## 🎯 Features
 
 - **Idempotent Setup Scripts** — Safe to re-run; scripts check if resources exist before creating
